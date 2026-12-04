@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior:none;background-color:#111318;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#e2e2e9","outline":"#928f9e","primary":"#c8bfff","primary-fixed-dim":"#c8bfff","primary-container":"#9b8cff","on-tertiary-fixed-variant":"#683d00","secondary":"#68d9c3","on-secondary":"#00382f","surface":"#111318","inverse-on-surface":"#2e3036","on-tertiary-container":"#4d2b00","error-container":"#93000a","surface-variant":"#33353a","background":"#111318","surface-container-lowest":"#0c0e13","on-error-container":"#ffdad6","primary-fixed":"#e5deff","surface-dim":"#111318","tertiary-container":"#ce8e45","surface-bright":"#37393f","tertiary":"#ffb86b","outline-variant":"#474553","tertiary-fixed":"#ffdcbc","on-secondary-fixed-variant":"#005045","on-primary-fixed":"#190064","tertiary-fixed-dim":"#ffb86b","on-tertiary-fixed":"#2c1700","on-error":"#690005","surface-container":"#1e1f25","inverse-surface":"#e2e2e9","secondary-fixed":"#86f6df","on-primary":"#2e158c","inverse-primary":"#5d4dbc","secondary-container":"#24a28e","secondary-fixed-dim":"#68d9c3","surface-tint":"#c8bfff","error":"#ffb4ab","on-primary-container":"#31198f","on-secondary-container":"#003029","on-surface-variant":"#c9c4d5","on-tertiary":"#492900","on-surface":"#e2e2e9","on-secondary-fixed":"#00201b","surface-container-low":"#1a1b21","surface-container-highest":"#33353a","surface-container-high":"#282a2f","on-primary-fixed-variant":"#4533a3"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-compact":"0.75rem","margin":"1.25rem","space-xl":"2rem","margin-mobile":"1rem","space-xs":"0.5rem","gutter":"1rem","space-md":"1rem","space-2xl":"3rem","space-sm":"0.75rem","space-lg":"1.5rem","space-2xs":"0.25rem"},"fontFamily":{"headline-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"display-stat-mobile":["Space Grotesk"],"label-caps":["JetBrains Mono"],"body-sm":["Inter"],"display-stat":["Space Grotesk"],"body-md":["Inter"],"headline-sm":["Space Grotesk"],"label-mono":["JetBrains Mono"],"body-lg":["Inter"],"headline-lg-mobile":["Space Grotesk"]},"fontSize":{"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"600"}],"display-stat-mobile":["40px",{"lineHeight":"44px","letterSpacing":"-0.04em","fontWeight":"700"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"display-stat":["48px",{"lineHeight":"52px","letterSpacing":"-0.04em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["16px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"600"}],"label-mono":["13px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.3)]"><div class="px-gutter h-6 flex items-center justify-between text-on-surface-variant font-label-mono text-body-sm"><span class="tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="ReelMeter Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrATAPfyIQkjOM13J2k3FdM5DixhXvZFGxszgGsO9YeKUrM7IA6sNZxZIbqowDbNxdlECji5iyh03V4f4wiXayoqRX6JIStAEqOxEeH6PLc5dj8gxctieUUdR4e7sfSe-wFwOanoIp-uZZhBgT5MJOKMEoSzFh1sqR7TnoxLfZi3VTSeRjVg_AF07AaofhDuzHEt-4WeoB4xDoqpu-ugWNrrZo5W3qrj7-FUnXTesU9j"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">ReelMeter</span><span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider mt-0.5">Analytics</span></div></div><div class="flex items-center gap-space-xs"><span class="font-label-caps text-label-caps px-space-2xs py-0.5 rounded bg-surface-container-high text-secondary tracking-widest">OLED SHIELD</span><button class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXuL2nOYmM8JUBWzrkpRtNp82yV6B7-2I_B-lBhT_dKbfCI53tPtnIQgSaSHdTbIMuM-yNnDJY_NE51KBbCz0vPbwwzD5FGmal4iqdUl0SeXZrSdHfchYJZjX8wVXRuwAxexy02oFJpFfgwRSPcmoyPcYpYkzbreIzvSKUHiFQR8Cevi_96B6J8_sOWhtFKfV8tP7iIsdFe7f9ueJk47aNTWKeclhE2N636rlfJqc"/></button></div></div></header><main class="flex flex-col relative w-full px-gutter pt-22 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full gap-space-lg select-none">
+<!-- Dynamic Wellbeing Pill Floating Telemetry -->
+<div class="w-full flex items-center justify-between px-space-md py-space-xs rounded-full bg-surface-container-high/60 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest truncate">Mindful Calibration Active</span>
+</div>
+<div class="flex items-center gap-1 font-label-mono text-label-mono text-on-surface-variant">
+<span>154m</span>
+<span class="text-outline text-body-sm font-body-sm">scrolled today</span>
+</div>
+</div>
+<!-- Header Section: Encouraging & Non-judgmental Framing -->
+<div class="flex flex-col gap-space-2xs">
+<div class="flex items-center gap-1.5">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Time Reclamation</span>
+<span class="material-symbols-outlined text-primary text-[14px]">auto_awesome</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Time is valuable.</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+      Your <span class="font-label-mono text-label-mono text-primary font-semibold">2h 34m</span> of scrolling today is potential energy waiting to be redirected. Here is what your mindful reclamation looks like in the real world.
+    </p>
+</div>
+<!-- Hero Time Equivalency Card & Distribution Visualization -->
+<div class="flex flex-col bg-surface-container p-space-md rounded-xl shadow-md gap-space-md">
+<!-- Period Interactive Switcher -->
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Opportunity Horizon</span>
+<div class="flex items-center p-0.5 rounded-full bg-surface-container-lowest" id="period-switch-root">
+<button class="px-space-sm py-1 rounded-full font-label-caps text-label-caps transition-all duration-200 bg-surface-container-high text-on-surface shadow-sm" id="btn-period-today" onclick="setHorizon('today')">
+          Today
+        </button>
+<button class="px-space-sm py-1 rounded-full font-label-caps text-label-caps transition-all duration-200 text-on-surface-variant hover:text-on-surface" id="btn-period-week" onclick="setHorizon('week')">
+          This Week (18h 14m)
+        </button>
+</div>
+</div>
+<!-- Main Metric Display with Pulse -->
+<div class="flex flex-col gap-1">
+<div class="flex items-baseline gap-space-xs flex-wrap">
+<span class="font-display-stat-mobile text-display-stat-mobile text-on-surface tracking-tighter" id="hero-stat-value">2h 34m</span>
+<span class="font-label-mono text-label-mono text-secondary px-space-xs py-0.5 rounded bg-secondary/10">100% Retrievable</span>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider" id="hero-stat-label">
+        Total Reclaimed Potential Energy
+      </p>
+</div>
+<!-- Segmented Multi-Category Distribution Bar -->
+<div class="flex flex-col gap-space-2xs">
+<div class="w-full h-3 rounded-full bg-surface-container-lowest overflow-hidden flex p-0.5 gap-0.5">
+<div class="h-full rounded-l-full bg-secondary transition-all duration-500 ease-out" style="width: 45%" title="Deep Work: 45%"></div>
+<div class="h-full bg-primary-container transition-all duration-500 ease-out" style="width: 25%" title="Reading: 25%"></div>
+<div class="h-full bg-tertiary transition-all duration-500 ease-out" style="width: 20%" title="Vitality: 20%"></div>
+<div class="h-full rounded-r-full bg-surface-bright transition-all duration-500 ease-out" style="width: 10%" title="Craft: 10%"></div>
+</div>
+<!-- Mini Category Legend -->
+<div class="grid grid-cols-2 gap-y-1 gap-x-2 pt-1 font-label-caps text-label-caps text-on-surface-variant">
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span class="truncate">Deep Work (45%)</span>
+</div>
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container shrink-0"></span>
+<span class="truncate">Reading (25%)</span>
+</div>
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary shrink-0"></span>
+<span class="truncate">Vitality (20%)</span>
+</div>
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright shrink-0"></span>
+<span class="truncate">Creative (10%)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Opportunity Equivalence Cards -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between px-space-2xs">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Tangible Equivalents</span>
+<span class="font-label-caps text-label-caps text-primary cursor-pointer hover:underline" onclick="randomizeEquivalents()">Re-shuffle</span>
+</div>
+<!-- 1. Focus & Deep Work Card -->
+<div class="group relative flex flex-col p-space-md rounded-xl bg-surface-container shadow-sm hover:shadow-md transition-all duration-300">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Deep Work</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">1h 10m alloc.</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight" id="eq-title-1">
+            3 focused 45-min deep work sprints
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-normal" id="eq-desc-1">
+            Enough time to complete your entire UX sprint wireframes or 2 high-priority coding PRs without notification fragmentation.
+          </p>
+</div>
+</div>
+<!-- Tactile Micro-bar indicator -->
+<div class="mt-3 w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 82%"></div>
+</div>
+</div>
+<!-- 2. Reading & Knowledge Card -->
+<div class="group relative flex flex-col p-space-md rounded-xl bg-surface-container shadow-sm hover:shadow-md transition-all duration-300">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">menu_book</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-wider">Knowledge</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">40m alloc.</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight" id="eq-title-2">
+            154 pages of reading
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-normal" id="eq-desc-2">
+            Equivalent to completing half of 'Atomic Habits' or 3 technical architecture whitepapers at steady pacing.
+          </p>
+</div>
+</div>
+<div class="mt-3 w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 65%"></div>
+</div>
+</div>
+<!-- 3. Health & Physical Vitality Card -->
+<div class="group relative flex flex-col p-space-md rounded-xl bg-surface-container shadow-sm hover:shadow-md transition-all duration-300">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-tertiary">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-label-caps text-label-caps text-tertiary uppercase tracking-wider">Vitality</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">30m alloc.</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight" id="eq-title-3">
+            3 full workouts or 12 km walk
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-normal" id="eq-desc-3">
+            Reclaim restorative physical movement, dopamine equilibrium, and pure outdoor mental reset.
+          </p>
+</div>
+</div>
+<div class="mt-3 w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 50%"></div>
+</div>
+</div>
+<!-- 4. Skill Mastery & Hobbies Card -->
+<div class="group relative flex flex-col p-space-md rounded-xl bg-surface-container shadow-sm hover:shadow-md transition-all duration-300">
+<div class="flex items-start gap-space-sm">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center shrink-0 text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">palette</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Craft</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">14m alloc.</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight" id="eq-title-4">
+            5 guitar practice sessions or 4 language units
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5 leading-normal" id="eq-desc-4">
+            Compound incremental motor mastery and creative expression instead of endless feed algorithmic cycles.
+          </p>
+</div>
+</div>
+<div class="mt-3 w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden">
+<div class="bg-surface-bright h-full rounded-full" style="width: 35%"></div>
+</div>
+</div>
+</div>
+<!-- Weekly Compounding Matrix Callout (Telemetry Glass) -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-space-md shadow-md flex flex-col gap-space-md">
+<div class="absolute -right-10 -bottom-10 w-36 h-36 rounded-full bg-primary/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">trending_up</span>
+<span class="font-label-caps text-label-caps text-on-surface uppercase tracking-wider">Compounding Matrix</span>
+</div>
+<span class="font-label-mono text-label-mono text-secondary px-2 py-0.5 rounded-full bg-secondary/10">+45 min/day pivot</span>
+</div>
+<!-- Telemetry Counter Breakdown Grid -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Weekly Yield</span>
+<span class="font-headline-md text-headline-md text-on-surface mt-1">5.25 hrs</span>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">+1 complete evening</span>
+</div>
+<div class="flex flex-col p-space-sm rounded-lg bg-surface-container">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Annual Reclaim</span>
+<span class="font-headline-md text-headline-md text-primary mt-1">273 hrs</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">&gt; 11 full solar days</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+      By softening your daily scrolling by just <strong class="text-on-surface font-semibold">45 minutes</strong>, you organically generate an extra month of waking creative life across four seasons.
+    </p>
+<!-- Visual Interactive Friction Slider Preview -->
+<div class="flex flex-col gap-space-xs p-space-sm rounded-lg bg-surface-container-lowest">
+<div class="flex items-center justify-between font-label-caps text-label-caps text-on-surface-variant">
+<span>Gentle Breathing Delay</span>
+<span class="text-primary font-label-mono text-label-mono" id="slider-sec">3.0 seconds</span>
+</div>
+<input class="w-full accent-primary bg-surface-container cursor-pointer h-1.5 rounded-lg" max="6" min="1" oninput="document.getElementById('slider-sec').innerText = parseFloat(this.value).toFixed(1) + ' seconds'" step="0.5" type="range" value="3"/>
+<div class="flex justify-between font-label-caps text-label-caps text-outline text-[9px]">
+<span>Light nudge (1s)</span>
+<span>Deep breath (6s)</span>
+</div>
+</div>
+<!-- Action Primary CTA with Micro-Interaction -->
+<button class="w-full h-[52px] rounded-xl bg-primary text-on-primary font-headline-sm text-headline-sm flex items-center justify-center gap-space-xs shadow-md active:scale-[0.98] transition-all duration-150" id="cta-button" onclick="triggerFrictionAction()">
+<span class="material-symbols-outlined text-[20px]">shield_with_heart</span>
+<span>Set Gentle Friction Reminder</span>
+</button>
+</div>
+<!-- Non-judgmental Scientific Disclaimer -->
+<div class="flex items-start gap-space-xs px-space-xs pb-space-sm opacity-80">
+<span class="material-symbols-outlined text-outline text-[16px] shrink-0 mt-0.5">verified_user</span>
+<p class="font-body-sm text-body-sm text-outline leading-tight">
+      Illustrative time equivalents calibrated against standard task velocity averages. Designed specifically for mindful agency, not guilt or self-criticism.
+    </p>
+</div>
+</div>
+<script>
+  function setHorizon(type) {
+    const btnToday = document.getElementById('btn-period-today');
+    const btnWeek = document.getElementById('btn-period-week');
+    const heroVal = document.getElementById('hero-stat-value');
+    const heroLbl = document.getElementById('hero-stat-label');
+
+    const cardTitle1 = document.getElementById('eq-title-1');
+    const cardTitle2 = document.getElementById('eq-title-2');
+    const cardTitle3 = document.getElementById('eq-title-3');
+    const cardTitle4 = document.getElementById('eq-title-4');
+
+    if (type === 'week') {
+      btnWeek.className = 'px-space-sm py-1 rounded-full font-label-caps text-label-caps transition-all duration-200 bg-surface-container-high text-on-surface shadow-sm';
+      btnToday.className = 'px-space-sm py-1 rounded-full font-label-caps text-label-caps transition-all duration-200 text-on-surface-variant hover:text-on-surface';
+      heroVal.textContent = '18h 14m';
+      heroLbl.textContent = 'Weekly Cumulative Reclaimable Energy';
+
+      cardTitle1.textContent = '24 focused 45-min deep work sprints';
+      cardTitle2.textContent = '1,120 pages (approx. 4 full non-fiction books)';
+      cardTitle3.textContent = '22 full training sessions or 90 km cycling';
+      cardTitle4.textContent = 'Full working prototype or finished instrument track';
+    } else {
+      btnToday.className = 'px-space-sm py-1 rounded-full font-label-caps text-label-caps transition-all duration-200 bg-surface-container-high text-on-surface shadow-sm';
+      btnWeek.className = 'px-space-sm py-1 rounded-full font-label-caps text-label-caps transition-all duration-200 text-on-surface-variant hover:text-on-surface';
+      heroVal.textContent = '2h 34m';
+      heroLbl.textContent = 'Total Reclaimed Potential Energy';
+
+      cardTitle1.textContent = '3 focused 45-min deep work sprints';
+      cardTitle2.textContent = '154 pages of reading';
+      cardTitle3.textContent = '3 full workouts or 12 km walk';
+      cardTitle4.textContent = '5 guitar practice sessions or 4 language units';
+    }
+  }
+
+  function randomizeEquivalents() {
+    const variations = [
+      {
+        t1: '2 whole wireframe prototypes designed',
+        t2: '200 pages of mindful long-form essays',
+        t3: '90-min recovery yoga & restorative sauna',
+        t4: 'Full weekly meal-prep for pristine nutrition'
+      },
+      {
+        t1: '3 focused 45-min deep work sprints',
+        t2: '154 pages of reading',
+        t3: '3 full workouts or 12 km walk',
+        t4: '5 guitar practice sessions or 4 language units'
+      }
+    ];
+    const picked = variations[Math.floor(Math.random() * variations.length)];
+    document.getElementById('eq-title-1').textContent = picked.t1;
+    document.getElementById('eq-title-2').textContent = picked.t2;
+    document.getElementById('eq-title-3').textContent = picked.t3;
+    document.getElementById('eq-title-4').textContent = picked.t4;
+  }
+
+  function triggerFrictionAction() {
+    const btn = document.getElementById('cta-button');
+    const originalContent = btn.innerHTML;
+    btn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">sync</span><span>Shield Calibrated</span>';
+    btn.classList.add('bg-secondary', 'text-on-secondary');
+    btn.classList.remove('bg-primary', 'text-on-primary');
+    
+    setTimeout(() => {
+      btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span><span>Gentle Pause Armed</span>';
+      setTimeout(() => {
+        btn.innerHTML = originalContent;
+        btn.classList.remove('bg-secondary', 'text-on-secondary');
+        btn.classList.add('bg-primary', 'text-on-primary');
+      }, 2000);
+    }, 800);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.4)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-gutter"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">timer</span><span class="font-label-caps text-label-caps">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 transition-colors text-primary font-semibold" data-path="analytics" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart</span><span class="font-label-caps text-label-caps">Analytics</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="insights" href="#"><span class="material-symbols-outlined text-[22px]">psychology</span><span class="font-label-caps text-label-caps">Insights</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">tune</span><span class="font-label-caps text-label-caps">Profile</span></a></div></nav></body></html>

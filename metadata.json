@@ -1,0 +1,6 @@
+{
+  "name": "ReelMeter",
+  "description": "Mindful short-form video telemetry, floating Reel Island HUD, circadian analytics, and time reclamation insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

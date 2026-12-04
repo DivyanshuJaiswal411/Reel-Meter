@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior:none;background-color:#111318;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#e2e2e9","outline":"#928f9e","primary":"#c8bfff","primary-fixed-dim":"#c8bfff","primary-container":"#9b8cff","on-tertiary-fixed-variant":"#683d00","secondary":"#68d9c3","on-secondary":"#00382f","surface":"#111318","inverse-on-surface":"#2e3036","on-tertiary-container":"#4d2b00","error-container":"#93000a","surface-variant":"#33353a","background":"#111318","surface-container-lowest":"#0c0e13","on-error-container":"#ffdad6","primary-fixed":"#e5deff","surface-dim":"#111318","tertiary-container":"#ce8e45","surface-bright":"#37393f","tertiary":"#ffb86b","outline-variant":"#474553","tertiary-fixed":"#ffdcbc","on-secondary-fixed-variant":"#005045","on-primary-fixed":"#190064","tertiary-fixed-dim":"#ffb86b","on-tertiary-fixed":"#2c1700","on-error":"#690005","surface-container":"#1e1f25","inverse-surface":"#e2e2e9","secondary-fixed":"#86f6df","on-primary":"#2e158c","inverse-primary":"#5d4dbc","secondary-container":"#24a28e","secondary-fixed-dim":"#68d9c3","surface-tint":"#c8bfff","error":"#ffb4ab","on-primary-container":"#31198f","on-secondary-container":"#003029","on-surface-variant":"#c9c4d5","on-tertiary":"#492900","on-surface":"#e2e2e9","on-secondary-fixed":"#00201b","surface-container-low":"#1a1b21","surface-container-highest":"#33353a","surface-container-high":"#282a2f","on-primary-fixed-variant":"#4533a3"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-compact":"0.75rem","margin":"1.25rem","space-xl":"2rem","margin-mobile":"1rem","space-xs":"0.5rem","gutter":"1rem","space-md":"1rem","space-22xl":"3rem","space-sm":"0.75rem","space-lg":"1.5rem","space-2xs":"0.25rem"},"fontFamily":{"headline-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"display-stat-mobile":["Space Grotesk"],"label-caps":["JetBrains Mono"],"body-sm":["Inter"],"display-stat":["Space Grotesk"],"body-md":["Inter"],"headline-sm":["Space Grotesk"],"label-mono":["JetBrains Mono"],"body-lg":["Inter"],"headline-lg-mobile":["Space Grotesk"]},"fontSize":{"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"600"}],"display-stat-mobile":["40px",{"lineHeight":"44px","letterSpacing":"-0.04em","fontWeight":"700"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"display-stat":["48px",{"lineHeight":"52px","letterSpacing":"-0.04em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["16px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"600"}],"label-mono":["13px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="px-gutter h-6 flex items-center justify-between text-on-surface-variant font-label-mono text-body-sm"><span class="tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="ReelMeter Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrATAPfyIQkjOM13J2k3FdM5DixhXvZFGxszgGsO9YeKUrM7IA6sNZxZIbqowDbNxdlECji5iyh03V4f4wiXayoqRX6JIStAEqOxEeH6PLc5dj8gxctieUUdR4e7sfSe-wFwOanoIp-uZZhBgT5MJOKMEoSzFh1sqR7TnoxLfZi3VTSeRjVg_AF07AaofhDuzHEt-4WeoB4xDoqpu-ugWNrrZo5W3qrj7-FUnXTesU9j"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">ReelMeter</span><span class="font-label-caps text-label-caps px-space-2xs py-0.5 rounded bg-surface-container-high text-primary tracking-widest">LIVE</span></div><div class="flex items-center gap-space-sm"><h1 class="hidden font-headline-sm text-headline-sm text-on-surface-variant">Analytics</h1><button class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXuL2nOYmM8JUBWzrkpRtNp82yV6B7-2I_B-lBhT_dKbfCI53tPtnIQgSaSHdTbIMuM-yNnDJY_NE51KBbCz0vPbwwzD5FGmal4iqdUl0SeXZrSdHfchYJZjX8wVXRuwAxexy02oFJpFfgwRSPcmoyPcYpYkzbreIzvSKUHiFQR8Cevi_96B6J8_sOWhtFKfV8tP7iIsdFe7f9ueJk47aNTWKeclhE2N636rlfJqc"/></button></div></div></header><main class="flex flex-col relative w-full px-gutter pt-22 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full pb-6 space-y-5">
+<!-- Dynamic Island Sub-Header Capsule -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(104,217,195,0.8)] animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Telemetry Active</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-mono text-body-sm shadow-sm">
+<span class="material-symbols-outlined text-[13px] text-primary">sync</span>
+<span>Sync: 2m ago</span>
+</div>
+</div>
+<!-- Screen Header & Time Filter Pills -->
+<div class="space-y-3">
+<div class="flex items-baseline justify-between">
+<div>
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Telemetry &amp; Trends</p>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Your Analytics</h2>
+</div>
+<button class="p-2 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+</button>
+</div>
+<!-- Date Range Pills -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-mono text-body-sm whitespace-nowrap active:scale-95 transition-all">Today</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-highest text-primary-fixed font-label-mono text-body-sm whitespace-nowrap shadow-[0_0_16px_rgba(155,140,255,0.35)] flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+        7 Days
+      </button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-mono text-body-sm whitespace-nowrap active:scale-95 transition-all">30 Days</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-mono text-body-sm whitespace-nowrap active:scale-95 transition-all">All Time</button>
+</div>
+</div>
+<!-- Key Analytics Summary Horizontal Scroll -->
+<div class="flex gap-3 overflow-x-auto no-scrollbar -mx-gutter px-gutter pb-1">
+<!-- Card 1: Total Reels -->
+<div class="min-w-[170px] flex-1 p-3.5 rounded-xl bg-surface-container-low shadow-sm flex flex-col justify-between space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Total Reels</span>
+<span class="material-symbols-outlined text-[16px] text-primary">smart_display</span>
+</div>
+<div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">892</div>
+<div class="flex items-center gap-1 font-label-mono text-body-sm text-tertiary">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>+6% vs lw</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Total Time -->
+<div class="min-w-[170px] flex-1 p-3.5 rounded-xl bg-surface-container-low shadow-sm flex flex-col justify-between space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Total Time</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">pace</span>
+</div>
+<div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">18h 14m</div>
+<div class="font-label-mono text-body-sm text-on-surface-variant">Daily avg: 2h 36m</div>
+</div>
+</div>
+<!-- Card 3: Avg Session -->
+<div class="min-w-[150px] flex-1 p-3.5 rounded-xl bg-surface-container-low shadow-sm flex flex-col justify-between space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Avg Session</span>
+<span class="material-symbols-outlined text-[16px] text-outline">timelapse</span>
+</div>
+<div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">11.4m</div>
+<div class="font-label-mono text-body-sm text-secondary">Target &lt; 10m</div>
+</div>
+</div>
+<!-- Card 4: Peak Day -->
+<div class="min-w-[160px] flex-1 p-3.5 rounded-xl bg-surface-container-low shadow-sm flex flex-col justify-between space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Peak Binge</span>
+<span class="material-symbols-outlined text-[16px] text-error">warning</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-on-surface">Sunday</div>
+<div class="font-label-mono text-body-sm text-error">214 reels</div>
+</div>
+</div>
+</div>
+<!-- Section 1: Multi-Layer Telemetry Chart -->
+<div class="p-4 rounded-xl bg-surface-container-low shadow-md space-y-3 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Volume vs Duration</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Daily Reel Count &amp; Hours</h3>
+</div>
+<div class="flex items-center gap-3 font-label-caps text-label-caps">
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-2.5 h-2.5 rounded-sm bg-primary/80"></span>Reels
+        </span>
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-3 h-0.5 bg-secondary"></span>Time
+        </span>
+</div>
+</div>
+<!-- Interactive Active Floating Callout for Friday -->
+<div class="p-2.5 rounded-lg bg-surface-container-highest/95 backdrop-blur-md shadow-md flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-mono text-primary font-semibold">Fri, Oct 20</span>
+</div>
+<div class="font-label-mono text-on-surface">
+<span class="text-on-surface font-semibold">168 Reels</span> • <span class="text-secondary font-semibold">3h 05m</span>
+</div>
+</div>
+<!-- Inline Combined Bar + Spline Chart SVG -->
+<div class="w-full relative pt-2 pb-1">
+<svg class="w-full h-44 overflow-visible" preserveaspectratio="none" viewbox="0 0 320 150">
+<defs>
+<lineargradient id="primaryBarGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#9b8cff" stop-opacity="0.95"></stop>
+<stop offset="100%" stop-color="#4533a3" stop-opacity="0.2"></stop>
+</lineargradient>
+<lineargradient id="activeBarGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#c8bfff" stop-opacity="1"></stop>
+<stop offset="100%" stop-color="#9b8cff" stop-opacity="0.5"></stop>
+</lineargradient>
+<lineargradient id="areaGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#68d9c3" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#68d9c3" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Subtle Horizontal Grid Lines -->
+<line stroke="#33353a" stroke-dasharray="2,2" stroke-width="0.5" x1="0" x2="320" y1="20" y2="20"></line>
+<line stroke="#33353a" stroke-dasharray="2,2" stroke-width="0.5" x1="0" x2="320" y1="55" y2="55"></line>
+<line stroke="#33353a" stroke-dasharray="2,2" stroke-width="0.5" x1="0" x2="320" y1="90" y2="90"></line>
+<line stroke="#33353a" stroke-width="0.75" x1="0" x2="320" y1="125" y2="125"></line>
+<!-- Goal Threshold Line (150 Reels mark ~ y=48) -->
+<line stroke="#ffb86b" stroke-dasharray="4,3" stroke-width="1.2" x1="0" x2="320" y1="48" y2="48"></line>
+<text fill="#ffb86b" font-family="JetBrains Mono" font-size="8" text-anchor="end" x="318" y="44">Daily Cap: 150</text>
+<!-- Mon: 104 reels -->
+<rect fill="url(#primaryBarGrad)" height="55" rx="3" width="18" x="12" y="70"></rect>
+<!-- Tue: 122 reels -->
+<rect fill="url(#primaryBarGrad)" height="65" rx="3" width="18" x="56" y="60"></rect>
+<!-- Wed: 89 reels -->
+<rect fill="url(#primaryBarGrad)" height="45" rx="3" width="18" x="100" y="80"></rect>
+<!-- Thu: 142 reels -->
+<rect fill="url(#primaryBarGrad)" height="73" rx="3" width="18" x="144" y="52"></rect>
+<!-- Fri (Active): 168 reels -->
+<rect fill="url(#activeBarGrad)" height="87" rx="3" width="18" x="188" y="38"></rect>
+<rect fill="none" height="91" opacity="0.6" rx="4" stroke="#c8bfff" stroke-width="1" width="22" x="186" y="36"></rect>
+<!-- Sat: 195 reels (exceeded) -->
+<rect fill="url(#primaryBarGrad)" height="101" rx="3" width="18" x="232" y="24"></rect>
+<!-- Sun: 214 reels (exceeded) -->
+<rect fill="url(#primaryBarGrad)" height="111" rx="3" width="18" x="276" y="14"></rect>
+<!-- Overlay Spline Line + Area (Time in Hours) -->
+<!-- Points: Mon(21,88) Tue(65,76) Wed(109,92) Thu(153,62) Fri(197,44) Sat(241,30) Sun(285,18) -->
+<path d="M 21 88 C 45 80, 50 76, 65 76 C 85 76, 95 92, 109 92 C 130 92, 140 65, 153 62 C 175 58, 185 45, 197 44 C 215 42, 225 32, 241 30 C 260 28, 270 20, 285 18 L 285 125 L 21 125 Z" fill="url(#areaGrad)"></path>
+<path d="M 21 88 C 45 80, 50 76, 65 76 C 85 76, 95 92, 109 92 C 130 92, 140 65, 153 62 C 175 58, 185 45, 197 44 C 215 42, 225 32, 241 30 C 260 28, 270 20, 285 18" fill="none" stroke="#68d9c3" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Node dots on hours -->
+<circle cx="21" cy="88" fill="#68d9c3" r="2.5"></circle>
+<circle cx="65" cy="76" fill="#68d9c3" r="2.5"></circle>
+<circle cx="109" cy="92" fill="#68d9c3" r="2.5"></circle>
+<circle cx="153" cy="62" fill="#68d9c3" r="2.5"></circle>
+<circle cx="197" cy="44" fill="#c8bfff" r="3.5" stroke="#111318" stroke-width="1.5"></circle>
+<circle cx="241" cy="30" fill="#68d9c3" r="2.5"></circle>
+<circle cx="285" cy="18" fill="#68d9c3" r="2.5"></circle>
+<!-- Day labels below axis -->
+<text fill="#928f9e" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="21" y="140">M</text>
+<text fill="#928f9e" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="65" y="140">T</text>
+<text fill="#928f9e" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="109" y="140">W</text>
+<text fill="#928f9e" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="153" y="140">T</text>
+<text fill="#c8bfff" font-family="JetBrains Mono" font-size="9" font-weight="bold" text-anchor="middle" x="197" y="140">F</text>
+<text fill="#928f9e" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="241" y="140">S</text>
+<text fill="#928f9e" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="285" y="140">S</text>
+</svg>
+</div>
+</div>
+<!-- Section 2: Hourly Activity Heatmap -->
+<div class="p-4 rounded-xl bg-surface-container-low shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Circadian Pattern</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">24-Hour Scrolling Heatmap</h3>
+</div>
+<span class="material-symbols-outlined text-[18px] text-tertiary">bedtime</span>
+</div>
+<!-- Heat strip matrix -->
+<div class="space-y-1.5 pt-1">
+<div class="grid grid-cols-12 gap-1">
+<!-- 12 AM to 11 AM (First 12 hours) -->
+<div class="h-6 rounded-sm bg-surface-container-highest/40 flex items-center justify-center font-label-caps text-[8px] text-outline" title="12 AM">00</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/20 flex items-center justify-center font-label-caps text-[8px] text-outline/50" title="1 AM">01</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/10 flex items-center justify-center font-label-caps text-[8px] text-outline/40" title="2 AM">02</div>
+<div class="h-6 rounded-sm bg-surface-container-lowest flex items-center justify-center font-label-caps text-[8px] text-outline/30" title="3 AM">03</div>
+<div class="h-6 rounded-sm bg-surface-container-lowest flex items-center justify-center font-label-caps text-[8px] text-outline/30" title="4 AM">04</div>
+<div class="h-6 rounded-sm bg-surface-container-lowest flex items-center justify-center font-label-caps text-[8px] text-outline/30" title="5 AM">05</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/30 flex items-center justify-center font-label-caps text-[8px] text-outline/50" title="6 AM">06</div>
+<div class="h-6 rounded-sm bg-primary-container/20 flex items-center justify-center font-label-caps text-[8px] text-primary" title="7 AM">07</div>
+<div class="h-6 rounded-sm bg-primary-container/40 flex items-center justify-center font-label-caps text-[8px] text-primary" title="8 AM">08</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/50 flex items-center justify-center font-label-caps text-[8px] text-outline" title="9 AM">09</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/40 flex items-center justify-center font-label-caps text-[8px] text-outline" title="10 AM">10</div>
+<div class="h-6 rounded-sm bg-primary-container/40 flex items-center justify-center font-label-caps text-[8px] text-primary" title="11 AM">11</div>
+</div>
+<div class="grid grid-cols-12 gap-1">
+<!-- 12 PM to 11 PM (Second 12 hours) -->
+<div class="h-6 rounded-sm bg-primary-container/60 flex items-center justify-center font-label-caps text-[8px] text-primary-fixed" title="12 PM">12</div>
+<div class="h-6 rounded-sm bg-primary-container/70 flex items-center justify-center font-label-caps text-[8px] text-primary-fixed" title="1 PM">13</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/60 flex items-center justify-center font-label-caps text-[8px] text-outline" title="2 PM">14</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/40 flex items-center justify-center font-label-caps text-[8px] text-outline" title="3 PM">15</div>
+<div class="h-6 rounded-sm bg-surface-container-highest/50 flex items-center justify-center font-label-caps text-[8px] text-outline" title="4 PM">16</div>
+<div class="h-6 rounded-sm bg-primary-container/50 flex items-center justify-center font-label-caps text-[8px] text-primary" title="5 PM">17</div>
+<div class="h-6 rounded-sm bg-primary-container/60 flex items-center justify-center font-label-caps text-[8px] text-primary" title="6 PM">18</div>
+<div class="h-6 rounded-sm bg-primary-container/80 flex items-center justify-center font-label-caps text-[8px] text-primary-fixed" title="7 PM">19</div>
+<!-- Bedtime Danger Zone 8PM - 11PM -->
+<div class="h-6 rounded-sm bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-caps text-[8px] font-bold shadow-[0_0_6px_rgba(206,142,69,0.5)]" title="8 PM">20</div>
+<div class="h-6 rounded-sm bg-tertiary text-on-tertiary flex items-center justify-center font-label-caps text-[8px] font-bold shadow-[0_0_8px_rgba(255,184,107,0.7)]" title="9 PM">21</div>
+<div class="h-6 rounded-sm bg-tertiary text-on-tertiary flex items-center justify-center font-label-caps text-[8px] font-bold shadow-[0_0_8px_rgba(255,184,107,0.7)]" title="10 PM">22</div>
+<div class="h-6 rounded-sm bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-caps text-[8px] font-bold shadow-[0_0_6px_rgba(206,142,69,0.5)]" title="11 PM">23</div>
+</div>
+</div>
+<!-- Alert Capsule Indicator -->
+<div class="flex items-center gap-2.5 p-2 rounded-lg bg-surface-container text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">bed</span>
+<div class="flex-1 min-w-0">
+<span class="font-headline-sm text-[13px] text-tertiary">Danger Zone: Bedtime Scrolling</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">57% of your reels occur between 8 PM and 11 PM.</p>
+</div>
+<button class="px-2 py-1 rounded bg-tertiary/15 text-tertiary font-label-caps text-label-caps whitespace-nowrap active:scale-95 transition-transform">Limit</button>
+</div>
+</div>
+<!-- Section 3: Instagram Session Distribution -->
+<div class="p-4 rounded-xl bg-surface-container-low shadow-sm space-y-3">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Scroll Habit Profiling</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Instagram Session Distribution</h3>
+</div>
+<div class="flex items-center gap-4 pt-1">
+<!-- Donut Chart Radial SVG -->
+<div class="relative w-28 h-28 flex-shrink-0">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<!-- Background track -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#282a2f" stroke-width="12"></circle>
+<!-- Segment 1: Quick peeks 38% -> dasharray = 38 * 2.387 = 90.7, circumference = 238.7 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#68d9c3" stroke-dasharray="90.7 238.7" stroke-dashoffset="0" stroke-linecap="round" stroke-width="12"></circle>
+<!-- Segment 2: Medium scrolls 44% -> dasharray = 105 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#9b8cff" stroke-dasharray="105 238.7" stroke-dashoffset="-93" stroke-linecap="round" stroke-width="12"></circle>
+<!-- Segment 3: Deep binge 18% -> dasharray = 43 -->
+<circle cx="50" cy="50" fill="none" r="38" stroke="#ffb86b" stroke-dasharray="43 238.7" stroke-dashoffset="-200" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+<span class="font-headline-sm text-[15px] text-on-surface">78</span>
+<span class="font-label-caps text-[8px] text-outline uppercase">Sessions</span>
+</div>
+</div>
+<!-- Donut Legend & Stats -->
+<div class="flex-1 space-y-2 min-w-0">
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary flex-shrink-0"></span>
+<span class="text-on-surface truncate">Quick peeks</span>
+</div>
+<div class="font-label-mono text-secondary font-semibold">38% <span class="text-outline text-body-sm font-normal">(&lt;2m)</span></div>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container flex-shrink-0"></span>
+<span class="text-on-surface truncate">Medium scrolls</span>
+</div>
+<div class="font-label-mono text-primary font-semibold">44% <span class="text-outline text-body-sm font-normal">(2-15m)</span></div>
+</div>
+<div class="flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-1.5 truncate">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary flex-shrink-0"></span>
+<span class="text-on-surface truncate">Deep binge</span>
+</div>
+<div class="font-label-mono text-tertiary font-semibold">18% <span class="text-outline text-body-sm font-normal">(&gt;15m)</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 4: Trend Comparison (This week vs Previous week) -->
+<div class="p-4 rounded-xl bg-surface-container-low shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Delta Comparison</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">This Week vs Previous Week</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-mono text-body-sm">Wk 42 vs 41</span>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-1">
+<div class="p-3 rounded-lg bg-surface-container flex flex-col space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline">Reel Delta</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">arrow_upward</span>
+</div>
+<div class="font-headline-md text-headline-md text-tertiary">+114</div>
+<p class="font-label-mono text-body-sm text-on-surface-variant">892 vs 778 reels</p>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex flex-col space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline">Duration Delta</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary">schedule</span>
+</div>
+<div class="font-headline-md text-headline-md text-tertiary">+1.2h</div>
+<p class="font-label-mono text-body-sm text-on-surface-variant">18.2h vs 17.0h</p>
+</div>
+</div>
+<!-- Comparative Horizontal Stack Bar -->
+<div class="space-y-1 pt-1">
+<div class="flex justify-between font-label-mono text-body-sm">
+<span class="text-on-surface-variant">Week-over-week velocity</span>
+<span class="text-tertiary font-semibold">+14.6% Exposure</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 44%"></div>
+<div class="bg-primary-container h-full" style="width: 36%"></div>
+<div class="bg-tertiary h-full" style="width: 20%"></div>
+</div>
+</div>
+</div>
+<!-- Micro Insight Delight Banner -->
+<div class="p-3.5 rounded-xl bg-surface-container-high shadow-md flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]">psychology</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-headline-sm text-[13px] text-on-surface">Insight of the Week</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Putting your phone across the room before 9 PM can reclaim ~1h 10m each night.</p>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.35)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-gutter"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">timer</span><span class="font-label-caps text-label-caps">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 transition-colors text-primary font-semibold" data-path="analytics" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart</span><span class="font-label-caps text-label-caps">Analytics</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="insights" href="#"><span class="material-symbols-outlined text-[22px]">psychology</span><span class="font-label-caps text-label-caps">Insights</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">tune</span><span class="font-label-caps text-label-caps">Profile</span></a></div></nav></body></html>

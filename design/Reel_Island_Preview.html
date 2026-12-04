@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior:none;background-color:#111318;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#e2e2e9","outline":"#928f9e","primary":"#c8bfff","primary-fixed-dim":"#c8bfff","primary-container":"#9b8cff","on-tertiary-fixed-variant":"#683d00","secondary":"#68d9c3","on-secondary":"#00382f","surface":"#111318","inverse-on-surface":"#2e3036","on-tertiary-container":"#4d2b00","error-container":"#93000a","surface-variant":"#33353a","background":"#111318","surface-container-lowest":"#0c0e13","on-error-container":"#ffdad6","primary-fixed":"#e5deff","surface-dim":"#111318","tertiary-container":"#ce8e45","surface-bright":"#37393f","tertiary":"#ffb86b","outline-variant":"#474553","tertiary-fixed":"#ffdcbc","on-secondary-fixed-variant":"#005045","on-primary-fixed":"#190064","tertiary-fixed-dim":"#ffb86b","on-tertiary-fixed":"#2c1700","on-error":"#690005","surface-container":"#1e1f25","inverse-surface":"#e2e2e9","secondary-fixed":"#86f6df","on-primary":"#2e158c","inverse-primary":"#5d4dbc","secondary-container":"#24a28e","secondary-fixed-dim":"#68d9c3","surface-tint":"#c8bfff","error":"#ffb4ab","on-primary-container":"#31198f","on-secondary-container":"#003029","on-surface-variant":"#c9c4d5","on-tertiary":"#492900","on-surface":"#e2e2e9","on-secondary-fixed":"#00201b","surface-container-low":"#1a1b21","surface-container-highest":"#33353a","surface-container-high":"#282a2f","on-primary-fixed-variant":"#4533a3"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter-compact":"0.75rem","margin":"1.25rem","space-xl":"2rem","margin-mobile":"1rem","space-xs":"0.5rem","gutter":"1rem","space-md":"1rem","space-2xl":"3rem","space-sm":"0.75rem","space-lg":"1.5rem","space-2xs":"0.25rem"},"fontFamily":{"headline-md":["Space Grotesk"],"headline-lg":["Space Grotesk"],"display-stat-mobile":["Space Grotesk"],"label-caps":["JetBrains Mono"],"body-sm":["Inter"],"display-stat":["Space Grotesk"],"body-md":["Inter"],"headline-sm":["Space Grotesk"],"label-mono":["JetBrains Mono"],"body-lg":["Inter"],"headline-lg-mobile":["Space Grotesk"]},"fontSize":{"headline-md":["20px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"600"}],"display-stat-mobile":["40px",{"lineHeight":"44px","letterSpacing":"-0.04em","fontWeight":"700"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"display-stat":["48px",{"lineHeight":"52px","letterSpacing":"-0.04em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["16px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"600"}],"label-mono":["13px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.3)]"><div class="px-gutter h-6 flex items-center justify-between text-on-surface-variant font-label-mono text-body-sm"><span class="tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="ReelMeter Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrATAPfyIQkjOM13J2k3FdM5DixhXvZFGxszgGsO9YeKUrM7IA6sNZxZIbqowDbNxdlECji5iyh03V4f4wiXayoqRX6JIStAEqOxEeH6PLc5dj8gxctieUUdR4e7sfSe-wFwOanoIp-uZZhBgT5MJOKMEoSzFh1sqR7TnoxLfZi3VTSeRjVg_AF07AaofhDuzHEt-4WeoB4xDoqpu-ugWNrrZo5W3qrj7-FUnXTesU9j"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">ReelMeter</span><span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider mt-0.5">Home</span></div></div><div class="flex items-center gap-space-xs"><span class="font-label-caps text-label-caps px-space-2xs py-0.5 rounded bg-surface-container-high text-secondary tracking-widest">OLED SHIELD</span><button class="w-11 h-11 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXuL2nOYmM8JUBWzrkpRtNp82yV6B7-2I_B-lBhT_dKbfCI53tPtnIQgSaSHdTbIMuM-yNnDJY_NE51KBbCz0vPbwwzD5FGmal4iqdUl0SeXZrSdHfchYJZjX8wVXRuwAxexy02oFJpFfgwRSPcmoyPcYpYkzbreIzvSKUHiFQR8Cevi_96B6J8_sOWhtFKfV8tP7iIsdFe7f9ueJk47aNTWKeclhE2N636rlfJqc"/></button></div></div></header><main class="flex flex-col relative w-full px-gutter pt-22 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full pb-8 space-y-6">
+<!-- Header Area -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">HUD Configuration</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">Reel Island</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Floating on-device telemetry overlay</p>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary/10">
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Overlay Granted</span>
+</div>
+</div>
+<!-- Interactive Live Mockup Container (Simulated Smartphone) -->
+<div class="relative w-full rounded-3xl bg-surface-container-lowest p-3 shadow-xl overflow-hidden">
+<!-- Ambient Backdrop Aura -->
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 w-48 h-32 bg-tertiary/20 blur-3xl rounded-full pointer-events-none transition-colors duration-500" id="ambient-aura"></div>
+<!-- Phone Bezel Interior -->
+<div class="relative w-full h-[360px] rounded-2xl bg-surface-dim overflow-hidden flex flex-col justify-between">
+<!-- Simulated Short Video Background -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center brightness-[0.45]" data-alt="A moody, cinematic vertical video frame of an urban neon-lit rainy night in Tokyo, soft purple street reflections, bokeh droplets on window, high dynamic range OLED dark aesthetics with deep shadows." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC02lD472o7wy4OY2k5bLrUryIbBNxiuhXtfqyjMP3SMjg6QS1GouutjcgEafzqv3Sc1z2rrrzSippC6gxyK56ouYryH9lgrVrYRHPllzj57d8jqvy3YSYxazTL7jvy_8ObTXNL9ucXOjRKpuXJ2EsgjeBDLDFhXRLMMRnYoMsSU6toJEBFi4-1QCgbIBGmhupnGpA5nBaaliMOjEuMHQgWtu_z1vhVEGSssu9rvtM')">
+</div>
+<!-- Video Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-b from-surface-dim/80 via-transparent to-surface-dim/95 pointer-events-none"></div>
+<!-- Live Floating Reel Island Pill (CRITICAL: Only Emoji + Count) -->
+<div class="relative z-30 pt-3 px-4 flex justify-center w-full transition-all duration-300" id="island-container">
+<div class="inline-flex items-center justify-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/85 backdrop-blur-xl shadow-lg transition-all duration-300 cursor-pointer active:scale-95" id="reel-island-pill" style="min-height: 28px;">
+<span class="text-[14px] leading-none transition-transform duration-300" id="pill-emoji">😐</span>
+<span class="font-label-mono text-label-mono text-on-surface tracking-tight font-semibold" id="pill-count">78</span>
+</div>
+</div>
+<!-- Right Reel Floating Action Bar Mockup -->
+<div class="relative z-10 flex justify-end pr-3 pb-8">
+<div class="flex flex-col items-center gap-4 text-on-surface/90">
+<div class="flex flex-col items-center gap-1">
+<div class="w-9 h-9 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">42.8k</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-9 h-9 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface">chat_bubble</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">892</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-9 h-9 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface">send</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Share</span>
+</div>
+<div class="w-9 h-9 rounded-full bg-surface-variant/40 backdrop-blur-md flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface">more_horiz</span>
+</div>
+</div>
+</div>
+<!-- Bottom Audio / Creator Mockup -->
+<div class="relative z-10 px-4 pb-3 flex items-center justify-between">
+<div class="flex items-center gap-2 max-w-[70%]">
+<div class="w-7 h-7 rounded-full bg-primary/20 flex items-center justify-center text-primary font-label-caps text-[10px] font-bold">
+            RM
+          </div>
+<div class="flex flex-col truncate">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface truncate">@neon_drifter • Reels</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant truncate">Original Audio • 128 BPM</span>
+</div>
+</div>
+<div class="w-6 h-6 rounded-md bg-surface-variant/60 flex items-center justify-center">
+<span class="material-symbols-outlined text-[13px] text-on-surface">music_note</span>
+</div>
+</div>
+</div>
+<!-- Live Preview Indicator Tag -->
+<div class="mt-2.5 px-1 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Simulated Instagram Feed</span>
+</div>
+<span class="font-label-mono text-label-caps text-outline">Real-Time Sync</span>
+</div>
+</div>
+<!-- Dynamic Threshold Showcase -->
+<div class="flex flex-col space-y-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Dynamic Threshold Spectrum</span>
+<span class="font-label-caps text-label-caps text-primary">Tap to preview HUD</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5" id="threshold-cards">
+<!-- 1. Low -->
+<button class="threshold-btn flex flex-col p-3 rounded-2xl bg-surface-container text-left transition-all hover:bg-surface-container-high focus:outline-none" data-state="low" onclick="setPreviewState('low', '😊', 24, '#68d9c3', 'bg-secondary/15', 'rgba(104,217,195,0.25)')">
+<div class="flex items-center justify-between w-full mb-1">
+<span class="text-[18px]">😊</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface">24</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Reels</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary mt-0.5">0-40 Low usage</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1">Healthy equilibrium</span>
+</button>
+<!-- 2. Moderate (Active Default) -->
+<button class="threshold-btn flex flex-col p-3 rounded-2xl bg-surface-container-high text-left shadow-sm transition-all focus:outline-none" data-state="moderate" onclick="setPreviewState('moderate', '😐', 78, '#ffb86b', 'bg-tertiary/20', 'rgba(255,184,107,0.3)')">
+<div class="flex items-center justify-between w-full mb-1">
+<span class="text-[18px]">😐</span>
+<span class="px-1.5 py-0.5 rounded-full bg-tertiary/20 text-tertiary font-label-caps text-[9px] uppercase tracking-wider">Active</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface">78</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Reels</span>
+</div>
+<span class="font-label-caps text-label-caps text-tertiary mt-0.5">41-100 Moderate</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1">Ambient awareness</span>
+</button>
+<!-- 3. High -->
+<button class="threshold-btn flex flex-col p-3 rounded-2xl bg-surface-container text-left transition-all hover:bg-surface-container-high focus:outline-none" data-state="high" onclick="setPreviewState('high', '😵', 156, '#ffb4ab', 'bg-error/20', 'rgba(255,180,171,0.3)')">
+<div class="flex items-center justify-between w-full mb-1">
+<span class="text-[18px]">😵</span>
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface">156</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Reels</span>
+</div>
+<span class="font-label-caps text-label-caps text-error mt-0.5">101-180 High usage</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1">Cognitive friction warning</span>
+</button>
+<!-- 4. Very High -->
+<button class="threshold-btn flex flex-col p-3 rounded-2xl bg-surface-container text-left transition-all hover:bg-surface-container-high focus:outline-none" data-state="urgent" onclick="setPreviewState('urgent', '🥵', 240, '#ffdad6', 'bg-error-container/40', 'rgba(255,80,80,0.35)')">
+<div class="flex items-center justify-between w-full mb-1">
+<span class="text-[18px]">🥵</span>
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-sm text-headline-sm text-on-surface">240</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Reels</span>
+</div>
+<span class="font-label-caps text-label-caps text-error mt-0.5">180+ Friction lock</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1">Intervention required</span>
+</button>
+</div>
+</div>
+<!-- Customization Controls Section -->
+<div class="flex flex-col space-y-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">HUD Behavior &amp; Layout</span>
+<!-- Master Switch Card -->
+<div class="flex items-center justify-between p-4 rounded-2xl bg-surface-container">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px] text-primary">visibility</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Enable Reel Island Overlay</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Haptic alert triggered on new milestone</span>
+</div>
+</div>
+<!-- Android Material Switch -->
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer" id="master-toggle" onchange="toggleOverlay(this)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-surface after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Overlay Position Selector (Segmented Radio) -->
+<div class="flex flex-col space-y-2 p-4 rounded-2xl bg-surface-container">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Screen Alignment</span>
+<span class="font-label-caps text-label-caps text-primary" id="alignment-label">Top Center</span>
+</div>
+<div class="grid grid-cols-4 gap-1.5 p-1 rounded-xl bg-surface-container-lowest">
+<button class="align-btn py-2 rounded-lg font-label-caps text-label-caps text-on-surface-variant transition-colors hover:text-on-surface" onclick="setIslandAlignment('left', this)">
+          Left
+        </button>
+<button class="align-btn py-2 rounded-lg font-label-caps text-label-caps bg-surface-container-high text-primary font-semibold transition-colors" onclick="setIslandAlignment('center', this)">
+          Center
+        </button>
+<button class="align-btn py-2 rounded-lg font-label-caps text-label-caps text-on-surface-variant transition-colors hover:text-on-surface" onclick="setIslandAlignment('right', this)">
+          Right
+        </button>
+<button class="align-btn py-2 rounded-lg font-label-caps text-label-caps text-on-surface-variant transition-colors hover:text-on-surface flex items-center justify-center gap-0.5" onclick="setIslandAlignment('free', this)">
+<span class="material-symbols-outlined text-[12px]">drag_indicator</span> Free
+        </button>
+</div>
+</div>
+<!-- Opacity Slider -->
+<div class="flex flex-col space-y-2.5 p-4 rounded-2xl bg-surface-container">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Smoked Glass Opacity</span>
+<span class="font-label-mono text-label-mono text-on-surface" id="opacity-val">85%</span>
+</div>
+<input class="w-full h-1.5 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary" id="opacity-slider" max="100" min="40" oninput="adjustOpacity(this.value)" type="range" value="85"/>
+<div class="flex justify-between font-label-caps text-label-caps text-outline">
+<span>40% Discreet</span>
+<span>85% Balanced</span>
+<span>100% Solid</span>
+</div>
+</div>
+<!-- Pill Scale Selection -->
+<div class="flex flex-col space-y-2 p-4 rounded-2xl bg-surface-container">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md font-semibold text-on-surface">Island Scale Size</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant" id="scale-label">Compact (Default)</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="scale-btn py-2 px-3 rounded-xl bg-surface-container-high text-primary font-label-mono text-body-sm transition-all flex flex-col items-center gap-0.5" onclick="setScaleSize('compact', this)">
+<span>Compact</span>
+<span class="font-label-caps text-[9px] text-outline">28px H</span>
+</button>
+<button class="scale-btn py-2 px-3 rounded-xl bg-surface-container-lowest text-on-surface-variant font-label-mono text-body-sm transition-all flex flex-col items-center gap-0.5" onclick="setScaleSize('standard', this)">
+<span>Standard</span>
+<span class="font-label-caps text-[9px] text-outline">34px H</span>
+</button>
+<button class="scale-btn py-2 px-3 rounded-xl bg-surface-container-lowest text-on-surface-variant font-label-mono text-body-sm transition-all flex flex-col items-center gap-0.5" onclick="setScaleSize('large', this)">
+<span>Large</span>
+<span class="font-label-caps text-[9px] text-outline">40px H</span>
+</button>
+</div>
+</div>
+<!-- Test Pulse Animation Button -->
+<button class="w-full py-3.5 px-4 rounded-2xl bg-surface-container-high hover:bg-surface-variant active:scale-[0.98] text-primary flex items-center justify-center gap-2 transition-all" id="test-pulse-btn" onclick="triggerPulseDemo()">
+<span class="material-symbols-outlined text-[18px]">vibration</span>
+<span class="font-headline-sm text-headline-sm">Test Pulse &amp; Haptic Ripple</span>
+</button>
+<!-- System Permission Diagnostic Card -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">security</span>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">Android System Permission</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">android.permission.SYSTEM_ALERT_WINDOW</span>
+</div>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Active</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro-Interactivity Script -->
+<script>
+  function setPreviewState(state, emoji, count, glowColor, badgeBg, auraColor) {
+    const pill = document.getElementById('reel-island-pill');
+    const pillEmoji = document.getElementById('pill-emoji');
+    const pillCount = document.getElementById('pill-count');
+    const aura = document.getElementById('ambient-aura');
+    
+    // Tactile bump animation
+    pill.classList.add('scale-110');
+    setTimeout(() => pill.classList.remove('scale-110'), 220);
+
+    pillEmoji.innerText = emoji;
+    pillCount.innerText = count;
+
+    // Shift ambient lighting
+    if (aura) {
+      aura.style.backgroundColor = auraColor;
+    }
+
+    // Toggle card styles
+    const cards = document.querySelectorAll('.threshold-btn');
+    cards.forEach(card => {
+      if (card.dataset.state === state) {
+        card.classList.remove('bg-surface-container');
+        card.classList.add('bg-surface-container-high');
+      } else {
+        card.classList.remove('bg-surface-container-high');
+        card.classList.add('bg-surface-container');
+      }
+    });
+  }
+
+  function toggleOverlay(el) {
+    const pill = document.getElementById('reel-island-pill');
+    if (el.checked) {
+      pill.style.opacity = '1';
+      pill.style.transform = 'translateY(0) scale(1)';
+    } else {
+      pill.style.opacity = '0';
+      pill.style.transform = 'translateY(-10px) scale(0.9)';
+    }
+  }
+
+  function setIslandAlignment(position, btn) {
+    const container = document.getElementById('island-container');
+    const label = document.getElementById('alignment-label');
+    const btns = document.querySelectorAll('.align-btn');
+    
+    btns.forEach(b => {
+      b.classList.remove('bg-surface-container-high', 'text-primary', 'font-semibold');
+      b.classList.add('text-on-surface-variant');
+    });
+    btn.classList.add('bg-surface-container-high', 'text-primary', 'font-semibold');
+    btn.classList.remove('text-on-surface-variant');
+
+    container.classList.remove('justify-start', 'justify-center', 'justify-end', 'pl-6', 'pr-6');
+
+    if (position === 'left') {
+      container.classList.add('justify-start', 'pl-6');
+      label.innerText = 'Top Left';
+    } else if (position === 'center') {
+      container.classList.add('justify-center');
+      label.innerText = 'Top Center (Default)';
+    } else if (position === 'right') {
+      container.classList.add('justify-end', 'pr-6');
+      label.innerText = 'Top Right';
+    } else {
+      container.classList.add('justify-center');
+      label.innerText = 'Free Float (Draggable)';
+    }
+  }
+
+  function adjustOpacity(val) {
+    const pill = document.getElementById('reel-island-pill');
+    const opacityLabel = document.getElementById('opacity-val');
+    opacityLabel.innerText = val + '%';
+    const dec = val / 100;
+    pill.style.backgroundColor = `rgba(18, 22, 32, ${dec})`;
+  }
+
+  function setScaleSize(scale, btn) {
+    const pill = document.getElementById('reel-island-pill');
+    const pillEmoji = document.getElementById('pill-emoji');
+    const pillCount = document.getElementById('pill-count');
+    const label = document.getElementById('scale-label');
+    const btns = document.querySelectorAll('.scale-btn');
+
+    btns.forEach(b => {
+      b.classList.remove('bg-surface-container-high', 'text-primary');
+      b.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+    });
+    btn.classList.add('bg-surface-container-high', 'text-primary');
+    btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+
+    if (scale === 'compact') {
+      pill.style.padding = '4px 12px';
+      pillEmoji.style.fontSize = '14px';
+      pillCount.style.fontSize = '13px';
+      label.innerText = 'Compact (Default)';
+    } else if (scale === 'standard') {
+      pill.style.padding = '6px 16px';
+      pillEmoji.style.fontSize = '16px';
+      pillCount.style.fontSize = '15px';
+      label.innerText = 'Standard';
+    } else {
+      pill.style.padding = '8px 20px';
+      pillEmoji.style.fontSize = '18px';
+      pillCount.style.fontSize = '17px';
+      label.innerText = 'Large';
+    }
+  }
+
+  function triggerPulseDemo() {
+    const pill = document.getElementById('reel-island-pill');
+    const btn = document.getElementById('test-pulse-btn');
+
+    btn.classList.add('scale-[0.97]');
+    setTimeout(() => btn.classList.remove('scale-[0.97]'), 150);
+
+    // Multi-beat rhythmic haptic pulse
+    pill.classList.remove('scale-100');
+    pill.classList.add('scale-125', 'bg-tertiary/40');
+
+    setTimeout(() => {
+      pill.classList.remove('scale-125', 'bg-tertiary/40');
+      pill.classList.add('scale-95');
+    }, 140);
+
+    setTimeout(() => {
+      pill.classList.remove('scale-95');
+      pill.classList.add('scale-115');
+    }, 280);
+
+    setTimeout(() => {
+      pill.classList.remove('scale-115');
+      pill.classList.add('scale-100');
+    }, 420);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.4)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-gutter"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 transition-colors text-primary font-semibold" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">timer</span><span class="font-label-caps text-label-caps">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="analytics" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart</span><span class="font-label-caps text-label-caps">Analytics</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="insights" href="#"><span class="material-symbols-outlined text-[22px]">psychology</span><span class="font-label-caps text-label-caps">Insights</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">tune</span><span class="font-label-caps text-label-caps">Profile</span></a></div></nav></body></html>

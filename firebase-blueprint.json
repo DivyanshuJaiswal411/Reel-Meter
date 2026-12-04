@@ -1,0 +1,359 @@
+{
+  "entities": {
+    "CloudUserProfile": {
+      "title": "CloudUserProfile",
+      "description": "Authenticated ReelMeter user profile document synced under users/{uid}.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name (1..60 chars)."
+        },
+        "handle": {
+          "type": "string",
+          "description": "User handle (1..40 chars)."
+        },
+        "email": {
+          "type": "string",
+          "description": "Verified account email (0..120 chars)."
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional profile photo URL (<= 500 chars, omitted when null)."
+        },
+        "dailyReelQuota": {
+          "type": "integer",
+          "description": "Daily target reel cap (10..1000)."
+        },
+        "dailyMinuteQuota": {
+          "type": "integer",
+          "description": "Daily target Instagram minute cap (10..720)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp() on every write."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "handle",
+        "dailyReelQuota",
+        "dailyMinuteQuota",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudDailyStat": {
+      "title": "CloudDailyStat",
+      "description": "Per-day ReelMeter telemetry summary separated into foreground seconds, estimated Reel seconds, detected swipes, and usage-estimated counts.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the parent user."
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "ISO date key YYYY-MM-DD matching the document ID."
+        },
+        "dayEpochMillis": {
+          "type": "integer",
+          "description": "Start-of-day UTC/local epoch milliseconds."
+        },
+        "instagramForegroundSeconds": {
+          "type": "integer",
+          "description": "Observed Instagram foreground seconds (0..86400)."
+        },
+        "estimatedReelSeconds": {
+          "type": "integer",
+          "description": "Estimated Reel consumption seconds (0..86400)."
+        },
+        "reelsDetected": {
+          "type": "integer",
+          "description": "Scroll signals observed when accessibility helper is enabled (0..50000)."
+        },
+        "reelsEstimated": {
+          "type": "integer",
+          "description": "Usage-based estimated Reel count (0..50000)."
+        },
+        "accuracyTier": {
+          "type": "string",
+          "enum": ["SIGNAL_ASSISTED", "USAGE_ESTIMATE", "MANUAL_LOG", "UNAVAILABLE"],
+          "description": "Telemetry transparency classification."
+        },
+        "sessionsCount": {
+          "type": "integer",
+          "description": "Number of foreground Instagram sessions on this day."
+        },
+        "longestSessionSeconds": {
+          "type": "integer",
+          "description": "Longest single session in seconds (0..86400)."
+        },
+        "peakHour": {
+          "type": "integer",
+          "description": "Peak hour of activity (-1 when none, or 0..23)."
+        },
+        "clientUpdatedAtMillis": {
+          "type": "integer",
+          "description": "Client modification timestamp used for conflict resolution."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "dateKey",
+        "dayEpochMillis",
+        "instagramForegroundSeconds",
+        "estimatedReelSeconds",
+        "reelsDetected",
+        "reelsEstimated",
+        "accuracyTier",
+        "sessionsCount",
+        "longestSessionSeconds",
+        "peakHour",
+        "clientUpdatedAtMillis",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudScrollSession": {
+      "title": "CloudScrollSession",
+      "description": "Individual Instagram session or manual check-in synced under users/{uid}/sessions/{sessionId}.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the parent user."
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "ISO date key YYYY-MM-DD."
+        },
+        "startTimeMillis": {
+          "type": "integer",
+          "description": "Session start epoch milliseconds."
+        },
+        "endTimeMillis": {
+          "type": "integer",
+          "description": "Session end epoch milliseconds (>= startTimeMillis)."
+        },
+        "instagramForegroundSeconds": {
+          "type": "integer",
+          "description": "Session foreground seconds (0..86400)."
+        },
+        "estimatedReelSeconds": {
+          "type": "integer",
+          "description": "Estimated Reel seconds during session (0..86400)."
+        },
+        "reelsDetected": {
+          "type": "integer",
+          "description": "Detected scroll signals during session (0..20000)."
+        },
+        "reelsEstimated": {
+          "type": "integer",
+          "description": "Usage-estimated Reels during session (0..20000)."
+        },
+        "accuracyTier": {
+          "type": "string",
+          "enum": ["SIGNAL_ASSISTED", "USAGE_ESTIMATE", "MANUAL_LOG", "UNAVAILABLE"],
+          "description": "Telemetry transparency classification."
+        },
+        "source": {
+          "type": "string",
+          "enum": ["USAGE_EVENTS", "ACCESSIBILITY_SIGNAL", "MANUAL_CHECK_IN"],
+          "description": "Signal source for this session."
+        },
+        "category": {
+          "type": "string",
+          "description": "Session bucket label (Quick peek, Medium scroll, Deep binge)."
+        },
+        "deleted": {
+          "type": "boolean",
+          "description": "Soft-delete tombstone flag for sync parity."
+        },
+        "clientUpdatedAtMillis": {
+          "type": "integer",
+          "description": "Client modification timestamp."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "dateKey",
+        "startTimeMillis",
+        "endTimeMillis",
+        "instagramForegroundSeconds",
+        "estimatedReelSeconds",
+        "reelsDetected",
+        "reelsEstimated",
+        "accuracyTier",
+        "source",
+        "category",
+        "deleted",
+        "clientUpdatedAtMillis",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CloudUserSettings": {
+      "title": "CloudUserSettings",
+      "description": "User thresholds, Reel Island HUD preferences, and wellbeing settings synced under users/{uid}/settings/{settingsId}.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the parent user."
+        },
+        "dailyReelQuota": {
+          "type": "integer",
+          "description": "Daily reel target cap (10..1000)."
+        },
+        "dailyMinuteQuota": {
+          "type": "integer",
+          "description": "Daily minute target cap (10..720)."
+        },
+        "thresholdLowMax": {
+          "type": "integer",
+          "description": "Upper limit for low emoji tier (5..500)."
+        },
+        "thresholdModerateMax": {
+          "type": "integer",
+          "description": "Upper limit for moderate emoji tier (> thresholdLowMax, <= 750)."
+        },
+        "thresholdHighMax": {
+          "type": "integer",
+          "description": "Upper limit for high emoji tier (> thresholdModerateMax, <= 1000)."
+        },
+        "softFrictionEnabled": {
+          "type": "boolean",
+          "description": "Whether mindful pause friction is enabled."
+        },
+        "breathingDelaySeconds": {
+          "type": "number",
+          "description": "Mindful breathing delay seconds (1.0..60.0)."
+        },
+        "sleepGuardEnabled": {
+          "type": "boolean",
+          "description": "Whether bedtime wind-down shield is enabled."
+        },
+        "sleepGuardStartHour": {
+          "type": "integer",
+          "description": "Sleep guard start hour (0..23)."
+        },
+        "sleepGuardEndHour": {
+          "type": "integer",
+          "description": "Sleep guard end hour (0..23)."
+        },
+        "reelIslandEnabled": {
+          "type": "boolean",
+          "description": "Whether floating Reel Island overlay is enabled."
+        },
+        "islandAlignment": {
+          "type": "string",
+          "enum": ["LEFT", "CENTER", "RIGHT", "FREE"],
+          "description": "Reel Island screen anchor alignment."
+        },
+        "islandOpacity": {
+          "type": "number",
+          "description": "Reel Island opacity (0.1..1.0)."
+        },
+        "islandScale": {
+          "type": "string",
+          "enum": ["COMPACT", "STANDARD", "LARGE"],
+          "description": "Reel Island pill size scale."
+        },
+        "quotaAlertsEnabled": {
+          "type": "boolean",
+          "description": "Whether 80%/100% quota alerts are enabled."
+        },
+        "themeMode": {
+          "type": "string",
+          "description": "Selected theme mode string."
+        },
+        "clientUpdatedAtMillis": {
+          "type": "integer",
+          "description": "Client settings timestamp."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "dailyReelQuota",
+        "dailyMinuteQuota",
+        "thresholdLowMax",
+        "thresholdModerateMax",
+        "thresholdHighMax",
+        "softFrictionEnabled",
+        "breathingDelaySeconds",
+        "sleepGuardEnabled",
+        "sleepGuardStartHour",
+        "sleepGuardEndHour",
+        "reelIslandEnabled",
+        "islandAlignment",
+        "islandOpacity",
+        "islandScale",
+        "quotaAlertsEnabled",
+        "themeMode",
+        "clientUpdatedAtMillis",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{uid}": {
+      "schema": { "$ref": "#/entities/CloudUserProfile" },
+      "description": "Private user profile document scoped strictly to authenticated owner uid."
+    },
+    "/users/{uid}/daily_stats/{date}": {
+      "schema": { "$ref": "#/entities/CloudDailyStat" },
+      "description": "Daily ReelMeter telemetry summary documents keyed by ISO date YYYY-MM-DD."
+    },
+    "/users/{uid}/sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/CloudScrollSession" },
+      "description": "Individual Instagram sessions and mindful check-ins scoped to owner uid."
+    },
+    "/users/{uid}/settings/{settingsId}": {
+      "schema": { "$ref": "#/entities/CloudUserSettings" },
+      "description": "Configurable thresholds, quota goals, and Reel Island settings scoped to owner uid."
+    }
+  }
+}
